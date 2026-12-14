@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Application -->
+    <string name="app_name">Transporti TN</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="tab_search">Recherche</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_profile">Profil</string>
+    <string name="coming_soon">Bientôt disponible</string>
+
+    <!-- Transport -->
+    <string name="transport_selection_title">Choisissez un mode de transport</string>
+    <string name="transport_bus">Bus</string>
+    <string name="transport_train">Train</string>
+    <string name="transport_metro">Métro</string>
+    <string name="transport_bus_description">Voyages entre les villes</string>
+    <string name="transport_train_description">Transport ferroviaire</string>
+    <string name="transport_metro_description">Déplacements urbains</string>
+    <string name="filter_all">Tous</string>
+
+    <!-- Common actions -->
+    <string name="cd_back">Retour</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_search">Rechercher</string>
+    <string name="action_clear">Effacer</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Bonjour !</string>
+    <string name="home_question">Où souhaitez-vous aller ?</string>
+    <string name="home_search_hint">Rechercher une station</string>
+    <string name="home_transport_modes">Modes de transport</string>
+    <string name="home_see_all">Voir tout</string>
+    <string name="home_menu_cd">Paramètres et langue</string>
+    <string name="journey_home_button">Chercher un trajet</string>
+
+    <!-- Popular destinations -->
+    <string name="destination_tunis">Tunis</string>
+    <string name="destination_sousse">Sousse</string>
+    <string name="destination_sfax">Sfax</string>
+
+    <!-- Map -->
+    <string name="map_location_permission_denied">Permission de localisation refusée</string>
+    <string name="map_my_location">Ma position</string>
+    <string name="map_zoom_in">Zoom avant</string>
+    <string name="map_zoom_out">Zoom arrière</string>
+
+    <!-- Stations -->
+    <string name="station_nearby_title">Stations proches</string>
+    <string name="station_nearby_empty">Aucune station proche</string>
+    <string name="station_unnamed">Arrêt sans nom</string>
+    <string name="station_sheet_close">Fermer la fiche</string>
+    <string name="station_nearby_see_all">Voir tout</string>
+    <string name="station_nearby_show_less">Réduire</string>
+    <string name="distance_meters">%1$d m</string>
+    <string name="distance_kilometers">%1$.1f km</string>
+
+    <!-- Search -->
+    <string name="search_min_chars">Tapez au moins %1$d caractères pour chercher une station.</string>
+    <string name="search_no_results">Aucun résultat</string>
+
+    <!-- Journey -->
+    <string name="journey_title">Itinéraire</string>
+    <string name="journey_back">Retour</string>
+    <string name="journey_origin">Départ</string>
+    <string name="journey_destination">Arrivée</string>
+    <string name="journey_search_title">Rechercher un trajet</string>
+    <string name="journey_search_button">Rechercher</string>
+    <string name="journey_clear">Effacer</string>
+    <string name="journey_results_title">Résultats de recherche</string>
+    <string name="journey_results_disclaimer">Stations les plus proches de votre départ et de votre arrivée pour chaque mode. L\'existence d\'une liaison directe, les horaires et les tarifs ne sont pas disponibles.</string>
+    <string name="journey_results_empty">Aucune station de ces modes à moins de 10 km de votre départ et de votre arrivée.</string>
+    <string name="journey_option_between">%1$s entre les deux stations</string>
+    <string name="journey_option_board_dist">À %1$s de votre départ</string>
+    <string name="journey_option_alight_dist">À %1$s de votre arrivée</string>
+    <string name="journey_see_on_map">Voir sur la carte</string>
+    <string name="journey_details_title">Détails du trajet</string>
+    <string name="journey_see_details">Voir les détails</string>
+    <string name="journey_details_air_distance">à vol d\'oiseau</string>
+    <string name="journey_details_favorite_add">Ajouter la station de départ aux favoris</string>
+    <string name="journey_details_favorite_remove">Retirer la station de départ des favoris</string>
+    <string name="journey_choose_station">Choisir une station</string>
+    <string name="journey_pick_origin">Choisir le départ</string>
+    <string name="journey_pick_destination">Choisir l\'arrivée</string>
+    <string name="journey_search_hint">Rechercher une station</string>
+    <string name="journey_no_results">Aucun résultat</string>
+    <string name="journey_swap">Inverser départ et arrivée</string>
+    <string name="journey_straight_line">Distance à vol d\'oiseau</string>
+    <string name="journey_notice">Distance indicative à vol d\'oiseau, sans correspondance ni réseau routier. Les horaires, durées réelles et tarifs ne sont pas disponibles.</string>
+    <string name="journey_show_origin">Voir le départ sur la carte</string>
+    <string name="journey_show_destination">Voir l\'arrivée sur la carte</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favoris</string>
+    <string name="favorites_empty_title">Aucune station favorite</string>
+    <string name="favorites_empty_hint">Touchez le cœur sur la fiche d\'une station pour la retrouver ici.</string>
+    <string name="favorites_open_map">Ouvrir la carte</string>
+    <string name="favorite_add">Ajouter aux favoris</string>
+    <string name="favorite_remove">Retirer des favoris</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Réglages</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_dialog_title">Choisir la langue</string>
+    <string name="settings_about">À propos de l\'application</string>
+    <string name="profile_language">Langue / Language</string>
+    <string name="profile_about">À propos de l\'application</string>
+    <string name="profile_help">Aide</string>
+    <string name="profile_help_title">Aide</string>
+    <string name="profile_close">Fermer</string>
+    <string name="profile_about_version">Version %1$s</string>
+    <string name="profile_about_description">Application de transport pour la Tunisie : bus, train et métro léger de Tunis. Projet universitaire.</string>
+    <string name="profile_help_map">Carte : touchez un point pour voir la station et les stations proches. Les filtres Bus, Train et Métro limitent les points affichés.</string>
+    <string name="profile_help_search">Recherche : pour chaque mode choisi, l\'application indique les stations les plus proches de votre départ et de votre arrivée.</string>
+    <string name="profile_help_location">Localisation : elle n\'est demandée que lorsque vous touchez le bouton de localisation de la carte, et jamais en arrière-plan.</string>
+    <string name="profile_help_data">Les horaires, durées et tarifs ne sont pas disponibles : l\'application affiche uniquement des données de stations issues d\'OpenStreetMap.</string>
+    <string name="auth_login_title">Connexion</string>
+    <string name="auth_register_title">Inscription</string>
+    <string name="auth_name">Nom</string>
+    <string name="auth_email">E-mail</string>
+    <string name="auth_password">Mot de passe</string>
+    <string name="auth_confirm_password">Confirmer le mot de passe</string>
+    <string name="auth_password_hint">%1$d caractères minimum</string>
+    <string name="auth_show_password">Afficher le mot de passe</string>
+    <string name="auth_hide_password">Masquer le mot de passe</string>
+    <string name="auth_login_button">Se connecter</string>
+    <string name="auth_register_button">Créer mon compte</string>
+    <string name="auth_goto_register">Pas encore de compte ? S\'inscrire</string>
+    <string name="auth_goto_login">Déjà un compte ? Se connecter</string>
+    <string name="auth_online_notice">Votre compte est créé en ligne. Vos favoris sont synchronisés entre vos appareils lorsque vous êtes connecté.</string>
+    <string name="auth_error_name">Entrez votre nom (2 caractères minimum).</string>
+    <string name="auth_error_email">Adresse e-mail invalide.</string>
+    <string name="auth_error_weak_password">Le mot de passe est trop court.</string>
+    <string name="auth_error_passwords_mismatch">Les mots de passe ne correspondent pas.</string>
+    <string name="auth_error_email_used">Un compte existe déjà avec cet e-mail sur ce téléphone.</string>
+    <string name="auth_error_credentials">E-mail ou mot de passe incorrect.</string>
+    <string name="auth_error_network">Pas de connexion à Internet. Réessayez.</string>
+    <string name="auth_error_unknown">Une erreur est survenue. Réessayez plus tard.</string>
+    <string name="profile_account_prompt">Connectez-vous pour synchroniser vos favoris entre vos appareils.</string>
+    <string name="profile_login">Se connecter</string>
+    <string name="profile_register">S\'inscrire</string>
+    <string name="profile_logout">Se déconnecter</string>
+    <string name="profile_help_favorites">Favoris : le cœur d\'une fiche station l\'enregistre sur votre téléphone. Une fois connecté, vos favoris sont synchronisés avec votre compte.</string>
+
+    <!-- About -->
+    <string name="about_version">Version %1$s</string>
+    <string name="about_description">Transporti TN aide à repérer les stations de bus, de train et de métro léger en Tunisie.</string>
+    <string name="about_data_sources">Les stations viennent d\'OpenStreetMap (© contributeurs OpenStreetMap) et peuvent être incomplètes ou dépassées. Fond de carte : OpenFreeMap. L\'application ne fournit ni horaires ni tarifs officiels.</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Tous vos trajets, simplement.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Découvrez les options de transport</string>
+    <string name="onboarding_desc_1">Bus, train et métro léger en Tunisie.</string>
+    <string name="onboarding_title_2">Trouvez une station</string>
+    <string name="onboarding_desc_2">Cherchez par nom en français, en arabe ou en anglais, et voyez-la sur la carte.</string>
+    <string name="onboarding_title_3">Repérez les stations proches</string>
+    <string name="onboarding_desc_3">Touchez un point de la carte pour voir les stations autour, avec leur distance.</string>
+    <string name="onboarding_next">Suivant</string>
+    <string name="onboarding_start">Commencer</string>
+    <string name="onboarding_skip">Passer</string>
+    <!-- Home - Villes -->
+    <string name="home_cities_title">Explorer par ville</string>
+    <string name="home_city_counts">Bus %1$d · Train %2$d · Métro %3$d</string>
+    <string name="home_city_stations">%1$d stations</string>
+
+    <!-- Villes -->
+    <string name="city_tunis">Tunis</string>
+    <string name="city_sousse">Sousse</string>
+    <string name="city_sfax">Sfax</string>
+
+    <!-- Aperçu de la carte -->
+    <string name="home_map_preview_title">Aperçu de la carte</string>
+    <string name="home_map_preview_cd">Aperçu de la carte, touchez pour l\'ouvrir</string>
+
+    <!-- Paramètres - Crédits des données -->
+    <string name="settings_data_credits">Données des stations et fond de carte : © contributeurs OpenStreetMap (licence ODbL). Tuiles : OpenFreeMap.</string>
+    <string name="settings_data_credits_link">Licence et attribution OpenStreetMap</string>
+
+    <string name="reservation_title">Réserver (simulation)</string>
+    <string name="reservation_demo_badge">DÉMO</string>
+    <string name="reservation_demo_banner">Simulation : aucune place n\'est réellement réservée, aucun paiement n\'est effectué et ce document n\'a pas valeur de billet.</string>
+    <string name="reservation_date">Date du voyage</string>
+    <string name="reservation_choose_date">Choisir une date</string>
+    <string name="reservation_passengers">Passagers</string>
+    <string name="reservation_passengers_decrease">Un passager de moins</string>
+    <string name="reservation_passengers_increase">Un passager de plus</string>
+    <string name="reservation_confirm">Confirmer la simulation</string>
+    <string name="reservation_login_required">Connectez-vous pour enregistrer une réservation de simulation dans votre compte.</string>
+    <string name="reservation_ok">OK</string>
+    <string name="reservation_cancel">Annuler</string>
+    <string name="reservation_error_not_logged_in">Connectez-vous pour réserver.</string>
+    <string name="reservation_error_date_missing">Choisissez une date de voyage.</string>
+    <string name="reservation_error_date_past">Choisissez une date à partir d\'aujourd\'hui.</string>
+    <string name="reservation_error_passengers">Le nombre de passagers doit être compris entre 1 et %1$d.</string>
+    <string name="reservation_error_mode">Ce mode de transport ne peut pas être réservé.</string>
+    <string name="reservations_title">Mes réservations</string>
+    <string name="reservations_empty">Aucune réservation</string>
+    <string name="reservations_empty_hint">Vos simulations de réservation apparaîtront ici.</string>
+    <string name="reservation_ref">Réf. %1$s</string>
+    <string name="reservation_pending_sync">En attente de synchronisation</string>
+    <string name="reservation_delete">Annuler la réservation</string>
+    <string name="reservation_delete_title">Annuler cette réservation ?</string>
+    <string name="reservation_delete_message">La simulation sera supprimée de votre compte.</string>
+    <string name="reservation_delete_confirm">Supprimer</string>
+    <string name="reservation_keep">Conserver</string>
+    <string name="journey_reserve_button">Réserver (simulation DÉMO)</string>
+    <string name="profile_reservations">Mes réservations (DÉMO)</string>
+    <plurals name="reservation_passengers_count">
+        <item quantity="one">%d passager</item>
+        <item quantity="other">%d passagers</item>
+    </plurals>
+
+    <string name="ticket_title">Obtenir mon ticket</string>
+    <string name="tickets_title">Mes tickets</string>
+    <string name="ticket_details_title">Détails du ticket</string>
+    <string name="ticket_generated_title">Votre ticket est prêt !</string>
+    <string name="ticket_generated_subtitle">Scannez le QR Code pour voyager</string>
+    <string name="ticket_status_valid">Validé</string>
+    <string name="ticket_status_used">Utilisé</string>
+    <string name="ticket_status_expired">Expiré</string>
+    <string name="ticket_status_cancelled">Annulé</string>
+    <string name="payment_status_pending">En attente</string>
+    <string name="payment_status_paid">Payé</string>
+    <string name="ticket_filter_all">Tous</string>
+    <string name="ticket_filter_valid">Valides</string>
+    <string name="ticket_filter_used">Utilisés</string>
+    <string name="ticket_demo_warning">Ce ticket est une démonstration et n\'est pas valable pour voyager.</string>
+    <string name="ticket_action_get">Obtenir mon ticket</string>
+    <string name="ticket_action_share">Partager le ticket</string>
+    <string name="responsible_space_title">Espace Responsable</string>
+    <string name="responsible_scan_button">Scanner un ticket</string>
+    <string name="responsible_view_tickets">Consulter les tickets</string>
+    <string name="scanner_title">Scanner un QR Code</string>
+    <string name="scanner_hint">Alignez le QR Code dans le cadre</string>
+    <string name="scan_result_valid">Ticket valide !</string>
+    <string name="scan_result_invalid">Ticket invalide</string>
+    <string name="confirm_cash_payment">Confirmer le paiement</string>
+    <string name="cash_payment_confirmed">Paiement en espèces confirmé !</string>
+    <string name="validate_boarding">Valider l\'embarquement</string>
+    <string name="boarding_validated">Embarquement validé !</string>
+    <string name="nav_responsible">Scanner</string>
+    <string name="profile_tickets">Mes tickets (DÉMO)</string>
+    <string name="profile_responsible">Espace Responsable</string>
+    <string name="journey_ticket_button">Obtenir mon ticket (DÉMO)</string>
+
+</resources>

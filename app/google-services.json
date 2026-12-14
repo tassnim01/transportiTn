@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "255584976025",
+    "project_id": "transportitn-ea424",
+    "storage_bucket": "transportitn-ea424.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255584976025:android:16a97c3b18dca0de8c8c08",
+        "android_client_info": {
+          "package_name": "tn.transportitn.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyk2VDlLgJ-aNk0DKeuHuzBMVYIFm5gMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

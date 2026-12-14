@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="tab_search">بحث</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_profile">الملف الشخصي</string>
+    <string name="coming_soon">قريباً</string>
+
+    <!-- Transport -->
+    <string name="transport_selection_title">اختر وسيلة النقل</string>
+    <string name="transport_bus">حافلة</string>
+    <string name="transport_train">قطار</string>
+    <string name="transport_metro">مترو</string>
+    <string name="transport_bus_description">رحلات بين المدن</string>
+    <string name="transport_train_description">النقل بالسكك الحديدية</string>
+    <string name="transport_metro_description">التنقل داخل المدينة</string>
+    <string name="filter_all">الكل</string>
+
+    <!-- Common actions -->
+    <string name="cd_back">رجوع</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_search">بحث</string>
+    <string name="action_clear">مسح</string>
+
+    <!-- Home -->
+    <string name="home_greeting">مرحباً!</string>
+    <string name="home_question">إلى أين تريد الذهاب؟</string>
+    <string name="home_search_hint">ابحث عن محطة</string>
+    <string name="home_transport_modes">وسائل النقل</string>
+    <string name="home_see_all">عرض الكل</string>
+    <string name="home_menu_cd">الإعدادات واللغة</string>
+    <string name="journey_home_button">البحث عن رحلة</string>
+
+    <!-- Popular destinations -->
+    <string name="destination_tunis">تونس</string>
+    <string name="destination_sousse">سوسة</string>
+    <string name="destination_sfax">صفاقس</string>
+
+    <!-- Map -->
+    <string name="map_location_permission_denied">تم رفض إذن تحديد الموقع</string>
+    <string name="map_my_location">موقعي</string>
+    <string name="map_zoom_in">تكبير</string>
+    <string name="map_zoom_out">تصغير</string>
+
+    <!-- Stations -->
+    <string name="station_nearby_title">محطات قريبة</string>
+    <string name="station_nearby_empty">لا توجد محطات قريبة</string>
+    <string name="station_unnamed">محطة بدون اسم</string>
+    <string name="station_sheet_close">إغلاق التفاصيل</string>
+    <string name="station_nearby_see_all">عرض الكل</string>
+    <string name="station_nearby_show_less">إخفاء</string>
+    <string name="distance_meters">%1$d م</string>
+    <string name="distance_kilometers">%1$.1f كم</string>
+
+    <!-- Search -->
+    <string name="search_min_chars">اكتب %1$d أحرف على الأقل للبحث عن محطة.</string>
+    <string name="search_no_results">لا توجد نتائج</string>
+
+    <!-- Journey -->
+    <string name="journey_title">الرحلة</string>
+    <string name="journey_back">رجوع</string>
+    <string name="journey_origin">من</string>
+    <string name="journey_destination">إلى</string>
+    <string name="journey_search_title">البحث عن رحلة</string>
+    <string name="journey_search_button">بحث</string>
+    <string name="journey_clear">مسح</string>
+    <string name="journey_results_title">نتائج البحث</string>
+    <string name="journey_results_disclaimer">أقرب المحطات إلى نقطة الانطلاق ونقطة الوصول لكل وسيلة نقل. الربط المباشر والجداول الزمنية والأسعار غير متوفرة.</string>
+    <string name="journey_results_empty">لا توجد محطة من هذه الوسائل على بعد أقل من 10 كم من الانطلاق والوصول.</string>
+    <string name="journey_option_between">%1$s بين المحطتين</string>
+    <string name="journey_option_board_dist">على بعد %1$s من نقطة الانطلاق</string>
+    <string name="journey_option_alight_dist">على بعد %1$s من نقطة الوصول</string>
+    <string name="journey_see_on_map">عرض على الخريطة</string>
+    <string name="journey_details_title">تفاصيل الرحلة</string>
+    <string name="journey_see_details">عرض التفاصيل</string>
+    <string name="journey_details_air_distance">مسافة مباشرة</string>
+    <string name="journey_details_favorite_add">إضافة محطة الانطلاق إلى المفضلة</string>
+    <string name="journey_details_favorite_remove">إزالة محطة الانطلاق من المفضلة</string>
+    <string name="journey_choose_station">اختر محطة</string>
+    <string name="journey_pick_origin">محطة الانطلاق</string>
+    <string name="journey_pick_destination">محطة الوصول</string>
+    <string name="journey_search_hint">ابحث عن محطة</string>
+    <string name="journey_no_results">لا توجد نتائج</string>
+    <string name="journey_swap">عكس الانطلاق والوصول</string>
+    <string name="journey_straight_line">المسافة المباشرة</string>
+    <string name="journey_notice">الجداول الزمنية والمدد والأسعار غير متوفرة: التطبيق لا يملك هذه البيانات.</string>
+    <string name="journey_show_origin">عرض الانطلاق</string>
+    <string name="journey_show_destination">عرض الوصول</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">المفضلة</string>
+    <string name="favorites_empty_title">لا توجد محطات مفضلة</string>
+    <string name="favorites_empty_hint">اضغط على القلب في بطاقة المحطة لتجدها هنا.</string>
+    <string name="favorites_open_map">فتح الخريطة</string>
+    <string name="favorite_add">إضافة إلى المفضلة</string>
+    <string name="favorite_remove">إزالة من المفضلة</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_language_dialog_title">اختر اللغة</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="profile_language">Langue / Language</string>
+    <string name="profile_about">حول التطبيق</string>
+    <string name="profile_help">المساعدة</string>
+    <string name="profile_help_title">المساعدة</string>
+    <string name="profile_close">إغلاق</string>
+    <string name="profile_about_version">الإصدار %1$s</string>
+    <string name="profile_about_description">تطبيق نقل لتونس: الحافلات والقطارات ومترو تونس الخفيف. مشروع جامعي.</string>
+    <string name="profile_help_map">الخريطة: المس نقطة لعرض المحطة والمحطات القريبة. مرشحات الحافلة والقطار والمترو تحدّ من النقاط المعروضة.</string>
+    <string name="profile_help_search">البحث: لكل وسيلة نقل مختارة، يعرض التطبيق أقرب المحطات إلى نقطة الانطلاق ونقطة الوصول.</string>
+    <string name="profile_help_location">الموقع: لا يُطلب إلا عند الضغط على زر الموقع في الخريطة، ولا يُستخدم أبدًا في الخلفية.</string>
+    <string name="profile_help_data">الجداول الزمنية والمدد والأسعار غير متوفرة: يعرض التطبيق فقط بيانات المحطات من OpenStreetMap.</string>
+    <string name="auth_login_title">تسجيل الدخول</string>
+    <string name="auth_register_title">إنشاء حساب</string>
+    <string name="auth_name">الاسم</string>
+    <string name="auth_email">البريد الإلكتروني</string>
+    <string name="auth_password">كلمة المرور</string>
+    <string name="auth_confirm_password">تأكيد كلمة المرور</string>
+    <string name="auth_password_hint">%1$d أحرف على الأقل</string>
+    <string name="auth_show_password">إظهار كلمة المرور</string>
+    <string name="auth_hide_password">إخفاء كلمة المرور</string>
+    <string name="auth_login_button">تسجيل الدخول</string>
+    <string name="auth_register_button">إنشاء حسابي</string>
+    <string name="auth_goto_register">ليس لديك حساب؟ أنشئ حسابًا</string>
+    <string name="auth_goto_login">لديك حساب؟ سجّل الدخول</string>
+    <string name="auth_online_notice">يتم إنشاء حسابك عبر الإنترنت. تتم مزامنة مفضلتك بين أجهزتك عند تسجيل الدخول.</string>
+    <string name="auth_error_name">أدخل اسمك (حرفان على الأقل).</string>
+    <string name="auth_error_email">عنوان بريد إلكتروني غير صالح.</string>
+    <string name="auth_error_weak_password">كلمة المرور قصيرة جدًا.</string>
+    <string name="auth_error_passwords_mismatch">كلمتا المرور غير متطابقتين.</string>
+    <string name="auth_error_email_used">يوجد حساب بهذا البريد على هذا الهاتف.</string>
+    <string name="auth_error_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة.</string>
+    <string name="auth_error_network">لا يوجد اتصال بالإنترنت. حاول مرة أخرى.</string>
+    <string name="auth_error_unknown">حدث خطأ. حاول لاحقًا.</string>
+    <string name="profile_account_prompt">سجّل الدخول لمزامنة مفضلتك بين أجهزتك.</string>
+    <string name="profile_login">تسجيل الدخول</string>
+    <string name="profile_register">إنشاء حساب</string>
+    <string name="profile_logout">تسجيل الخروج</string>
+    <string name="profile_help_favorites">المفضلة: القلب في بطاقة المحطة يحفظها على هاتفك. بعد تسجيل الدخول تتم مزامنتها مع حسابك.</string>
+
+    <!-- About -->
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_description">يساعدك Transporti TN على العثور على محطات الحافلات والقطارات والمترو الخفيف في تونس.</string>
+    <string name="about_data_sources">تأتي المحطات من OpenStreetMap (© مساهمو OpenStreetMap) وقد تكون ناقصة أو قديمة. خريطة الأساس: OpenFreeMap. لا يوفر التطبيق مواعيد أو تعريفات رسمية.</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">جميع رحلاتك، ببساطة.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">اكتشف خيارات النقل</string>
+    <string name="onboarding_desc_1">الحافلات والقطارات والمترو الخفيف في تونس.</string>
+    <string name="onboarding_title_2">ابحث عن محطة</string>
+    <string name="onboarding_desc_2">ابحث بالاسم بالفرنسية أو العربية أو الإنجليزية وشاهدها على الخريطة.</string>
+    <string name="onboarding_title_3">اكتشف المحطات القريبة</string>
+    <string name="onboarding_desc_3">المس نقطة على الخريطة لرؤية المحطات المجاورة ومسافتها.</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_start">ابدأ</string>
+    <string name="onboarding_skip">تخطي</string>
+    <!-- الصفحة الرئيسية - المدن -->
+    <string name="home_cities_title">استكشف حسب المدينة</string>
+    <string name="home_city_counts">حافلة %1$d · قطار %2$d · مترو %3$d</string>
+    <string name="home_city_stations">%1$d محطة</string>
+
+    <!-- المدن -->
+    <string name="city_tunis">تونس</string>
+    <string name="city_sousse">سوسة</string>
+    <string name="city_sfax">صفاقس</string>
+
+    <!-- معاينة الخريطة -->
+    <string name="home_map_preview_title">معاينة الخريطة</string>
+    <string name="home_map_preview_cd">معاينة الخريطة، المس لفتحها</string>
+
+    <!-- الإعدادات - مصادر البيانات -->
+    <string name="settings_data_credits">بيانات المحطات وخريطة الأساس: © مساهمو OpenStreetMap (رخصة ODbL). البلاط: OpenFreeMap.</string>
+    <string name="settings_data_credits_link">رخصة OpenStreetMap والإسناد</string>
+
+    <string name="reservation_title">حجز (محاكاة)</string>
+    <string name="reservation_demo_badge">تجريبي</string>
+    <string name="reservation_demo_banner">محاكاة: لا يتم حجز أي مقعد فعليًا ولا يتم أي دفع وهذه الوثيقة ليست تذكرة.</string>
+    <string name="reservation_date">تاريخ السفر</string>
+    <string name="reservation_choose_date">اختر تاريخًا</string>
+    <string name="reservation_passengers">المسافرون</string>
+    <string name="reservation_passengers_decrease">مسافر أقل</string>
+    <string name="reservation_passengers_increase">مسافر أكثر</string>
+    <string name="reservation_confirm">تأكيد المحاكاة</string>
+    <string name="reservation_login_required">سجّل الدخول لحفظ حجز تجريبي في حسابك.</string>
+    <string name="reservation_ok">موافق</string>
+    <string name="reservation_cancel">إلغاء</string>
+    <string name="reservation_error_not_logged_in">سجّل الدخول للحجز.</string>
+    <string name="reservation_error_date_missing">اختر تاريخ السفر.</string>
+    <string name="reservation_error_date_past">اختر تاريخًا ابتداءً من اليوم.</string>
+    <string name="reservation_error_passengers">يجب أن يكون عدد المسافرين بين 1 و%1$d.</string>
+    <string name="reservation_error_mode">لا يمكن حجز وسيلة النقل هذه.</string>
+    <string name="reservations_title">حجوزاتي</string>
+    <string name="reservations_empty">لا توجد حجوزات</string>
+    <string name="reservations_empty_hint">ستظهر هنا حجوزاتك التجريبية.</string>
+    <string name="reservation_ref">المرجع %1$s</string>
+    <string name="reservation_pending_sync">في انتظار المزامنة</string>
+    <string name="reservation_delete">إلغاء الحجز</string>
+    <string name="reservation_delete_title">إلغاء هذا الحجز؟</string>
+    <string name="reservation_delete_message">ستُحذف المحاكاة من حسابك.</string>
+    <string name="reservation_delete_confirm">حذف</string>
+    <string name="reservation_keep">الإبقاء</string>
+    <string name="journey_reserve_button">حجز (محاكاة تجريبية)</string>
+    <string name="profile_reservations">حجوزاتي (تجريبي)</string>
+    <plurals name="reservation_passengers_count">
+        <item quantity="zero">%d مسافر</item>
+        <item quantity="one">مسافر واحد</item>
+        <item quantity="two">مسافران</item>
+        <item quantity="few">%d مسافرين</item>
+        <item quantity="many">%d مسافرًا</item>
+        <item quantity="other">%d مسافر</item>
+    </plurals>
+
+    <string name="ticket_title">احصل على تذكرتي</string>
+    <string name="tickets_title">تذكاراتي</string>
+    <string name="ticket_details_title">تفاصيل التذكرة</string>
+    <string name="ticket_generated_title">تذكرتك جاهزة!</string>
+    <string name="ticket_generated_subtitle">امسح رمز الاستجابة السريعة للسفر</string>
+    <string name="ticket_status_valid">ساري</string>
+    <string name="ticket_status_used">مستخدم</string>
+    <string name="ticket_status_expired">منتهي الصلاحية</string>
+    <string name="ticket_status_cancelled">ملغي</string>
+    <string name="payment_status_pending">قيد الانتظار</string>
+    <string name="payment_status_paid">مدفوع</string>
+    <string name="ticket_filter_all">الكل</string>
+    <string name="ticket_filter_valid">السارية</string>
+    <string name="ticket_filter_used">المستخدمة</string>
+    <string name="ticket_demo_warning">هذه التذكرة تجريبية وليست صالحة للسفر.</string>
+    <string name="ticket_action_get">احصل على تذكرتي</string>
+    <string name="ticket_action_share">مشاركة التذكرة</string>
+    <string name="responsible_space_title">فضاء المسؤول</string>
+    <string name="responsible_scan_button">مسح تذكرة</string>
+    <string name="responsible_view_tickets">عرض التذكارات</string>
+    <string name="scanner_title">مسح رمز الاستجابة السريعة</string>
+    <string name="scanner_hint">محاذاة رمز الاستجابة السريعة داخل الإطار</string>
+    <string name="scan_result_valid">تذكرة صالحة!</string>
+    <string name="scan_result_invalid">تذكرة غير صالحة</string>
+    <string name="confirm_cash_payment">تأكيد الدفع</string>
+    <string name="cash_payment_confirmed">تم تأكيد الدفع نقداً!</string>
+    <string name="validate_boarding">تأكيد الصعود</string>
+    <string name="boarding_validated">تم تأكيد الصعود!</string>
+    <string name="nav_responsible">مسح</string>
+    <string name="profile_tickets">تذكاراتي (تجريبي)</string>
+    <string name="profile_responsible">فضاء المسؤول</string>
+    <string name="journey_ticket_button">احصل على تذكرتي (تجريبي)</string>
+
+</resources>
